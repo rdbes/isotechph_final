@@ -1,0 +1,16 @@
+{
+    "name": "isotech/cms",
+    "description": "ISO Consultants Philippines CMS",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-mysqli": "*",
+        "phpmailer/phpmailer": "^6.9",
+        "setasign/fpdf": "^1.8"
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        }
+    }
+}

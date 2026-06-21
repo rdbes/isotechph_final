@@ -1,0 +1,31 @@
+/vendor/
+/node_modules/
+
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+/cache/
+/tmp/
+/storage/
+
+# Local project documentation
+PRESENTATION.md
+
+assets/img/uploads/*
+!assets/img/uploads/.gitkeep
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.bak
+
+.phpunit.result.cache
